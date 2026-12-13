@@ -43,28 +43,28 @@ It measures what every chat loads before you type, clears the junk, finds the co
 **Claude Code**
 
 ```bash
-/plugin marketplace add defiphill/raptor
+/plugin marketplace add agentephill/raptor
 /plugin install raptor@raptor
 ```
 
 **Codex**
 
 ```bash
-codex plugin marketplace add defiphill/raptor
+codex plugin marketplace add agentephill/raptor
 codex plugin add raptor@raptor
 ```
 
 **Any other agent** (Hermes, Cursor, Gemini CLI, opencode and more), via the [`skills`](https://github.com/vercel-labs/skills) CLI:
 
 ```bash
-npx skills add https://github.com/defiphill/raptor --skill raptor
+npx skills add https://github.com/agentephill/raptor --skill raptor
 ```
 
 <details>
 <summary>No installer? Copy the folder.</summary>
 
 ```bash
-git clone https://github.com/defiphill/raptor /tmp/raptor
+git clone https://github.com/agentephill/raptor /tmp/raptor
 cp -R /tmp/raptor/skills/raptor ~/.claude/skills/raptor                 # Claude Code
 cp -R /tmp/raptor/skills/raptor ~/.codex/skills/raptor                  # Codex
 cp -R /tmp/raptor/skills/raptor ~/.hermes/skills/productivity/raptor    # Hermes

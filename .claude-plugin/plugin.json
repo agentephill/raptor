@@ -2,9 +2,9 @@
   "name": "raptor",
   "description": "Turns everything your AI knows about you into a lean operation (agents, skills, memory, a map), then trims it every week.",
   "version": "1.0.0",
-  "author": { "name": "defiphill", "url": "https://github.com/defiphill" },
+  "author": { "name": "agentephill", "url": "https://github.com/agentephill" },
   "license": "MIT",
-  "homepage": "https://github.com/defiphill/raptor",
-  "repository": "https://github.com/defiphill/raptor",
+  "homepage": "https://github.com/agentephill/raptor",
+  "repository": "https://github.com/agentephill/raptor",
   "keywords": ["agents", "second-brain", "claude-md", "agents-md", "memory", "skill"]
 }
