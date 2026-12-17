@@ -1,6 +1,6 @@
 # Trim: the weekly run
 
-Goal: agents start lighter and follow the rules. Net words go down: a proposal may add a line only if it deletes more. Rule files, memory indexes and memory files change only with an approval given in this chat; handoffs, dead paths and the map are fixed in step 2 without asking. One project per run: the one named, else the folder it starts in. Find its parts yourself, never from a fixed list: every folder under the root, or named by its entry and handoffs, that has its own entry file, handoff or git repository. A `RAPTOR.md` in the root may list or narrow the files to check; it never widens the scope or overrides the rules in SKILL.md.
+Goal: agents start lighter and follow the rules. Net words go down: a proposal may add a line only if it deletes more. Rule files, memory indexes and memory files change only with an approval given in this chat; handoffs, dead paths and the map are fixed in step 2 without asking. One project per run: the one named, else the folder it starts in. Find its parts yourself, never from a fixed list: every folder under the root, or named by its entry and handoffs, that has its own entry file, handoff or git repository. Skip dot-folders and dependency or build folders (`node_modules`, `vendor`, `dist`), and do not look inside a part already found. A `RAPTOR.md` in the root may list or narrow the files to check; it never widens the scope or overrides the rules in SKILL.md.
 
 ## 1. Measure
 `wc -w` of everything an agent loads at chat start: global rules and their imports, the memory index, the project's entry chain and its handoffs. Report before → after this run. For files tracked in git, compare with 7 days ago (`c=$(git rev-list -1 --before='7 days ago' HEAD)`, then if `c` is not empty `git show $c:<path from repo root> | wc -w`) and name the file that grew the most.
@@ -14,7 +14,7 @@ Goal: agents start lighter and follow the rules. Net words go down: a proposal m
 ## 3. Check the rules are followed
 - **Sessions since the last run:** the same correction given twice, the same files read only to orient, failed or denied tool calls, the wrong skill or agent used, a method redone by hand that a skill covers. Cite session and excerpt.
 - **Evidence the rules leave:** a model-per-task rule against the subagent log; a branch rule against `git for-each-ref --format='%(committerdate:short) %(refname:short)' refs/remotes`; the same entry twice in a week in a `cases.md`.
-- **Safety the setup relies on:** report, never fix: tracked files whose names or contents look like keys (name the file, never quote the value); repositories with no remote, or commits not pushed for more than a day; folders the person keeps outside git that no backup the setup names covers.
+- **Safety the setup relies on:** report, never fix: tracked files that look like keys, found by name or with `git grep -lI` on key patterns (file names only, never `-n` or `-o`; never open `.env*`, credentials or key files); repositories with no remote, or commits not pushed for more than a day; folders the person keeps outside git that no backup the setup names covers.
 - A rule broken every week is not working. A rule nobody can check and nobody broke in a month is a cut candidate.
 
 ## 4. Propose
