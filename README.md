@@ -141,7 +141,7 @@ The shape comes from the author's own setup: one entry and four agents, in daily
 1. **Measures** every word loaded at chat start and names the file that grew this week.
 2. **Fixes on its own:** handoffs back to live work and next step, duplicate and empty files to the Trash, dead paths repaired.
 3. **Checks** last week's sessions: the correction given twice, the wrong skill, the method redone by hand, the rule its own evidence says is broken.
-4. **Proposes** at most 5 cuts, each with file, current text, new text and evidence.
+4. **Proposes** at most 5 changes, each with file, current text, new text and evidence. A mistake corrected twice becomes a check that fails on the real case and passes on the fixed one, not one more rule to forget.
 
 ```
 2. AGENTS.md, "Model rotation" (212 words)

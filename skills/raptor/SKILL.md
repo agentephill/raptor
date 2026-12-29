@@ -1,6 +1,6 @@
 ---
 name: raptor
-description: Turns a person's AI setup into a lean operation and keeps it lean, like Raptor 1 to 3 - fewer parts, more thrust. Build mode reads everything the AI already knows about the person (memory, chat history, files, rules) and builds one entry, agents with contracts, skills, memory, state and a map. Trim mode runs weekly - measures what loads at chat start, cleans junk, mines sessions for repeated corrections, checks the rules are followed and proposes at most 5 cuts the owner approves. Use for /raptor, "run raptor", "organize my AI setup", "build my second brain", "clean up my agents", "trim the rules".
+description: Turns a person's AI setup into a lean operation and keeps it lean, like Raptor 1 to 3 - fewer parts, more thrust. Build mode reads everything the AI already knows about the person (memory, chat history, files, rules) and builds one entry, agents with contracts, skills, memory, state and a map. Trim mode runs weekly - measures what loads at chat start, cleans junk, mines sessions for repeated corrections, turns them into checks, sees that the rules are followed and proposes at most 5 changes the owner approves. Use for /raptor, "run raptor", "organize my AI setup", "build my second brain", "clean up my agents", "trim the rules".
 ---
 
 # /raptor

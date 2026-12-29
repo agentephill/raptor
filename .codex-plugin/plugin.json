@@ -1,6 +1,6 @@
 {
   "name": "raptor",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Turns everything your AI knows about you into a lean operation (agents, skills, memory, a map), then trims it every week.",
   "author": { "name": "agentephill", "url": "https://github.com/agentephill" },
   "homepage": "https://github.com/agentephill/raptor",
